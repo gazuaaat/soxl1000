@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-28",
+  "session_start": "2026-11-28T07:00:00+09:00",
+  "session_end": "2026-11-29T07:00:00+09:00",
+  "symbol": "SOXLUSDT",
+  "trades": [
+    {
+      "time": "2026-11-28T07:22:23+09:00",
+      "side": "BUY",
+      "position_side": "BOTH",
+      "price": 35.45,
+      "qty": 81.54,
+      "quote_qty": 2890.593,
+      "realized_pnl": 0.0,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "9884637126",
+      "trade_id": "491486492"
+    },
+    {
+      "time": "2026-11-28T07:22:23+09:00",
+      "side": "BUY",
+      "position_side": "BOTH",
+      "price": 35.45,
+      "qty": 341.59,
+      "quote_qty": 12109.3655,
+      "realized_pnl": 0.0,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "9884637126",
+      "trade_id": "491486493"
+    },
+    {
+      "time": "2026-11-28T07:38:11+09:00",
+      "side": "SELL",
+      "position_side": "BOTH",
+      "price": 35.55,
+      "qty": 107.71,
+      "quote_qty": 3829.0905,
+      "realized_pnl": 10.771,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "9885141794",
+      "trade_id": "491502071"
+    },
+    {
+      "time": "2026-11-28T07:38:11+09:00",
+      "side": "SELL",
+      "position_side": "BOTH",
+      "price": 35.55,
+      "qty": 30.99,
+      "quote_qty": 1101.6945,
+      "realized_pnl": 3.099,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "9885141794",
+      "trade_id": "491502072"
+    },
+    {
+      "time": "2026-11-28T07:38:11+09:00",
+      "side": "SELL",
+      "position_side": "BOTH",
+      "price": 35.55,
+      "qty": 284.43,
+      "quote_qty": 10111.4865,
+      "realized_pnl": 28.443,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "9885141794",
+      "trade_id": "491502073"
+    }
+  ],
+  "income": {
+    "realized_pnl": 42.313,
+    "commission": 0.0,
+    "funding": 0.0,
+    "other": 0.0
+  },
+  "net_pnl": 42.31,
+  "wins": 1,
+  "losses": 0,
+  "volume": 30042.23,
+  "equity_end": 53384.41,
+  "wallet_end": 53384.41,
+  "unrealized_end": 0.0,
+  "collected_at": "2026-11-29T07:10:07+09:00",
+  "sample": false
+}
