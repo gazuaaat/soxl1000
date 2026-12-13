@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:10:06+09:00",
+  "updated_at": "2026-12-14T07:10:07+09:00",
   "config": {
     "title": "SOXL로 하루 $1,000 벌기",
     "symbol": "SOXLUSDT",
@@ -274,6 +274,20 @@
       "losses": 0,
       "volume": 246560.05,
       "equity_end": 79530.77,
+      "video_url": null,
+      "sample": false
+    },
+    {
+      "date": "2026-12-13",
+      "net_pnl": 0.02,
+      "realized_pnl": 0.0,
+      "fees": 0.0,
+      "funding": 0.0159,
+      "trades": 3,
+      "wins": 0,
+      "losses": 0,
+      "volume": 501.68,
+      "equity_end": 79530.79,
       "video_url": null,
       "sample": false
     }

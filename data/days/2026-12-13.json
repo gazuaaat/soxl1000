@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "session_start": "2026-12-13T07:00:00+09:00",
+  "session_end": "2026-12-14T07:00:00+09:00",
+  "symbol": "SOXLUSDT",
+  "trades": [
+    {
+      "time": "2026-12-13T16:31:29+09:00",
+      "side": "SELL",
+      "position_side": "BOTH",
+      "price": 35.5,
+      "qty": 2.35,
+      "quote_qty": 83.425,
+      "realized_pnl": 0.0,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "11347084190",
+      "trade_id": "544363051"
+    },
+    {
+      "time": "2026-12-13T16:31:29+09:00",
+      "side": "SELL",
+      "position_side": "BOTH",
+      "price": 35.56,
+      "qty": 4.7,
+      "quote_qty": 167.132,
+      "realized_pnl": 0.0,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "11347084189",
+      "trade_id": "544363621"
+    },
+    {
+      "time": "2026-12-13T16:31:30+09:00",
+      "side": "SELL",
+      "position_side": "BOTH",
+      "price": 35.62,
+      "qty": 7.05,
+      "quote_qty": 251.121,
+      "realized_pnl": 0.0,
+      "fee": 0.0,
+      "fee_asset": "USDT",
+      "maker": true,
+      "order_id": "11347084188",
+      "trade_id": "544365097"
+    }
+  ],
+  "income": {
+    "realized_pnl": 0.0,
+    "commission": 0.0,
+    "funding": 0.0159,
+    "other": 0.0
+  },
+  "net_pnl": 0.02,
+  "wins": 0,
+  "losses": 0,
+  "volume": 501.68,
+  "equity_end": 79530.79,
+  "wallet_end": 79530.79,
+  "unrealized_end": 0.0,
+  "collected_at": "2026-12-14T07:10:07+09:00",
+  "sample": false
+}
